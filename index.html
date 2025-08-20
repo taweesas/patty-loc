@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<body>
+    <input id="location" type="text">
+
+    <script src="https://code.jquery.com/jquery.js"></script>
+    <script src="patty-loc.js"></script>
+    <script>
+        $(function () {
+            $("#location").geolocation({
+                onLocated: function(position) {
+                    console.log(position.coords.latitude);
+                }
+            });
+
+            // var location = new Geolocation();
+        });
+    </script>
+</body>
+</html>
